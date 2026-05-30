@@ -14,6 +14,9 @@ app.get('/linkedin', (req,res)=>{
 app.get('/gmail', (req,res)=>{
     res.send('param7015gamail.com')
 })
+app.get('/github', (req,res)=>{
+    res.send('param7015github.com')
+})
 
 app.get('/pass', (req,res)=>{
     res.send('457895416')
